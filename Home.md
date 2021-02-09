@@ -38,6 +38,6 @@ Also indentation of lines will be lost in the html because it trims the lines. T
 
 And yeah you can insert html in your markdown files to display on your documentation. This isn't a security issue for documentation unless for some reason you try convert this to a wiki with anyone-can-access stuff or you let untrustworthy people edit the documentation.
 
-### If you want accounts or an anyone-can-access system
+## If you want accounts or an anyone-can-access system
 
 Just use dokuwiki or mediawiki. A proper account system and stuff requires a webserver, which this was created specifically to avoid requiring.
