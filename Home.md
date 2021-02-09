@@ -40,4 +40,4 @@ And yeah you can insert html in your markdown files to display on your documenta
 
 ## If you want accounts or an anyone-can-access system
 
-Just use dokuwiki or mediawiki. A proper account system and stuff requires a webserver, which this was created specifically to avoid requiring.
+Just use dokuwiki or mediawiki. A proper account system and stuff requires a webserver, which my project was created specifically to avoid requiring since I had a usecase where such a thing was just bloat.
