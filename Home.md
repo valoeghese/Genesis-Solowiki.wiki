@@ -32,8 +32,6 @@ surround with `__` for underline
 use `{url|text}` to create a hyperlink
 use `!{image location|alt text|size}` to create an image. The size and alt text are optional.
 
-speechmarks are converted to quote tags. (they display as fancy speech marks)
-
 Also indentation of lines will be lost in the html because it trims the lines. This can be solved by using `&nbsp;` at the beginning of a line (the html code for space).
 
 And yeah you can insert html in your markdown files to display on your documentation. This isn't a security issue for documentation unless for some reason you try convert this to a wiki with anyone-can-access stuff or you let untrustworthy people edit the documentation.
